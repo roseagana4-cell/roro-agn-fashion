@@ -1,0 +1,207 @@
+/* Reset de base */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 50px;
+    background-color: #111;
+    color: white;
+}
+
+header img {
+    height: 60px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #ddd;
+}
+
+/* Hero / Page produits */
+.produits {
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #f4f4f4;
+}
+
+.produits h2 {
+    font-size: 2em;
+    margin-bottom: 30px;
+}
+/* 1. On crée la grille pour mettre les produits côte à côte */
+.liste-produits {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 colonnes égales */
+    gap: 20px; /* Espace entre les produits */
+    padding: 20px;
+}
+
+/* 2. ON RÉDUIT LA TAILLE DES IMAGES ICI */
+.produit-card img {
+    width: 100%;        /* L'image s'adapte à la petite colonne */
+    height: 200px;      /* ON FORCE UNE HAUTEUR PLUS PETITE */
+    object-fit: contain; /* L'image entière sera visible sans être coupée */
+    background-color: #f9f9f9; /* Petit fond gris pour le style */
+    border-radius: 8px;
+}
+
+/* 3. Style de la carte pour qu'elle soit plus élégante */
+.produit-card {
+    border: 1px solid #eee;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+/* Style pour la page Contact */
+main {
+    background-color: #f9f9f9;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    margin-top: 30px !important;
+}
+
+h2 {
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+label {
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 5px;
+    display: block;
+}
+
+input, textarea {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    transition: border-color 0.3s ease;
+    font-family: Arial, sans-serif;
+}
+
+/* Effet quand on clique dans une case */
+input:focus, textarea:focus {
+    border-color: #000;
+    outline: none;
+    background-color: #fff;
+}
+
+/* Style du bouton Envoyer */
+button[type="submit"] {
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Effet au survol du bouton */
+button[type="submit"]:hover {
+    background-color: #333;
+    transform: translateY(-2px);
+}
+
+/* Zone "Nos infos" */
+.nos-infos {
+    margin-top: 40px;
+    text-align: center;
+    border-top: 1px solid #eee;
+    padding-top: 20px;
+}
+
+/* --- STYLE DU PANIER --- */
+
+/* Pour le texte "MON PANIER (0)" au milieu de ta page */
+#compteur-panier {
+    text-align: center;
+    font-family: 'Arial', sans-serif;
+    letter-spacing: 2px;
+    margin: 40px 0;
+    text-transform: uppercase;
+    color: #333;
+}
+
+/* Pour les images du sac et des chaussures DANS la page panier.html */
+.panier-item img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover; /* Pour que l'image ne soit pas écrasée */
+    border-radius: 5px;
+    margin-right: 15px;
+}
+
+/* Pour aligner le texte et l'image dans la liste du panier */
+.panier-item {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    padding: 10px 0;
+}
+
+/* Style pour la bannière plein écran */
+.hero-section {
+    /* Utilise ton image fond.png */
+    background-image: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('fond.png');
+    
+    /* Affiche l'image en entier sans déformation */
+    background-size: cover;
+    
+    /* Centre l'image pour essayer de voir la tête et les pieds */
+    background-position: center;
+    
+    /* Prend 10% de la hauteur de l'écran */
+    height: 100vh; 
+    
+    /* Centre le texte au milieu de l'image */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.overlay-text h1 {
+    font-size: clamp(2rem, 8vw, 4rem); /* Taille s'adapte à l'écran */
+    margin: 0;
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.7);
+}
+
+.overlay-text p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.btn-decouvrir {
+    display: inline-block;
+    padding: 10px 25px;
+    background-color: white;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn-decouvrir:hover {
+    background-color: #ddd;
+}

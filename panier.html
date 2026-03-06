@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Mon Panier - Roro Agn Fashion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <img src="logo.png" alt="Logo Roro Agn Fashion" width="100">
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="produits.html">Produits</a></li>
+                <li><a href="panier.html">Panier<span id="chiffre-panier"></span></a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section>
+        <h2>Votre Panier</h2>
+        
+        <div id="liste-panier">
+            <p>Chargement du panier...</p>
+        </div>
+           
+            <div style="margin-top: 20px; border-top: 2px solid #000; padding-top: 10px;">
+    <button onclick="viderLePanier()" style="background: red; color: white; padding: 10px; border: none; cursor: pointer;">Vider le Panier</button>
+    
+    <button onclick="envoyerWhatsApp()" style="background: #25D366; color: white; padding: 10px; border: none; cursor: pointer; margin-left: 10px; font-weight: bold;">
+        Valider sur WhatsApp
+    </button>
+</div>
+            
+        </div>
+    </section>
+
+    <script src="panier.js"></script>
+</body>
+</html>

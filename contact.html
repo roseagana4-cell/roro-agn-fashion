@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact - Roro Agn Fashion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="produits.html">Produits</a></li>
+                <li><a href="panier.html">Panier</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main style="padding: 20px; max-width: 600px; margin: auto;">
+        <h2>Contactez-nous</h2>
+        
+        <form onsubmit="alert('Merci ! Votre message a été reçu.'); return false;" style="display: flex; flex-direction: column; gap: 15px;">
+            
+            <label>Nom complet :</label>
+            <input type="text" required style="padding: 10px;">
+
+            <label>Email :</label>
+            <input type="email" required style="padding: 10px;">
+
+            <label>Message :</label>
+            <textarea rows="6" required style="width: 100%; padding: 10px;"></textarea>
+
+            <button type="submit" style="background: black; color: white; padding: 15px; cursor: pointer; border: none; font-weight: bold;">
+                ENVOYER LE MESSAGE
+            </button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Roro Agn Fashion - Tous droits réservés</p>
+    </footer>
+
+</body>
+</html>
